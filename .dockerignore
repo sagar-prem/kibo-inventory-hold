@@ -1,0 +1,13 @@
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/.vs
+**/.vscode
+**/.idea
+**/.git
+**/.github
+**/*.user
+**/.env
+frontend/node_modules
+frontend/dist
